@@ -21,3 +21,6 @@ h-old-dir
 *.bak-*
 src/*.bak-*
 waitloop-*.done
+
+# embedded separate git repo — carried on its own, not as a gitlink
+artifact-repo/
