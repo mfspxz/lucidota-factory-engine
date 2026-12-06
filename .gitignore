@@ -1,0 +1,23 @@
+# live runtime state — never versioned
+queue.sqlite
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+queue.sqlite.bak-*
+worktrees/
+worker-data/
+integration/
+broker-lab/
+test-claimfix/
+logs/
+engine.pid
+status.json
+opencode-router.json*
+# build products / binaries / backups
+target/
+factory-engine
+factory-engine.bak-*
+h-old-dir
+*.bak-*
+src/*.bak-*
+waitloop-*.done
